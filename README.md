@@ -1,6 +1,6 @@
-# Dr. Scratch — Mobile Scratch & Dent Repair
+# Dr. Scratchy — Mobile Scratch & Dent Repair
 
-Website, print collateral and sales playbook for Adolfo Vazquez's mobile scratch, dent and paint repair business (Riverside County / Inland Empire). Call or text (951) 933-6030.
+Website, print collateral and sales playbook for Dr. Scratchy (DBA), a mobile scratch, dent and paint repair business (Riverside County / Inland Empire). Call or text (951) 933-6030.
 
 - **Live site:** https://drscratchy.com (Cloudflare Worker `drscratch`; www, dritchy.com and bro.itcosc.com 301 to it)
 - **Brand source of truth:** [BRAND.md](BRAND.md) — prices, motto, disclosures, colours. Change prices there first.
@@ -21,7 +21,7 @@ py build.py
 npx wrangler deploy        # needs CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID in env
 ```
 
-## Verify with Adolfo before printing in bulk
+## Verify with the owner before printing in bulk
 - Service-area cities, payment methods (cash / card / Zelle), Spanish spoken
 - He agrees to the starting-at prices (about 2x market, $350 minimum) and quotes exotic/specialty paint higher, in writing
 - California BAR Automotive Repair Dealer registration (see `playbook/compliance-checklist.md`)

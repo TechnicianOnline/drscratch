@@ -1,4 +1,4 @@
-# Dr. Scratch — 30-Day "Cash in the Door" Marketing Plan
+# Dr. Scratchy — 30-Day "Cash in the Door" Marketing Plan
 
 **Area:** Riverside County & the Inland Empire. **Phone/text:** (951) 933-6030.
 **Motto on everything:** *Tired of the eyesore? The Doctor comes to your door.*
@@ -10,7 +10,7 @@ Priorities in order: **(1) be findable on Google, (2) post before/afters daily, 
 ## Days 1–3: Setup (do all of it — it's free)
 
 ### Google Business Profile (most important — this is where people search "scratch repair near me")
-- Create at business.google.com. Name: **Dr. Scratch Mobile Scratch & Dent Repair** (only use a name you can back up — Google suspends keyword-stuffed names; verify against your DBA).
+- Create at business.google.com. Name: **Dr. Scratchy Mobile Scratch & Dent Repair** (only use a name you can back up — Google suspends keyword-stuffed names; verify against your DBA).
 - **Primary category:** Auto body shop (skip any dent-removal category — we don't offer it). Also add: Auto restoration service, Auto painting (if available).
 - **Service-area business:** hide your home address, list cities: Riverside, Corona, Eastvale, Norco, Jurupa Valley, Moreno Valley, Perris, Menifee, Murrieta, Temecula, Lake Elsinore, Hemet.
 - Hours: realistic. Set "Messaging/Text" as the main contact.
@@ -117,7 +117,7 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 ### 1. Dealerships — used-car managers & recon
 **Who:** Used car manager or recon/service manager at Riverside Auto Center, Corona, Temecula Valley, Moreno Valley auto malls and independent used lots.
 **Pitch:**
-> "Hi, I'm Adolfo with Dr. Scratch — mobile scratch, dent and wheel repair.
+> "Hi, I'm with Dr. Scratchy — mobile scratch, dent and wheel repair.
 > I come to your lot and fix scratches, bumper scuffs, curb rash and headlights on your used inventory — no sublet trip, no downtime.
 > Bumpers starting at $225, wheels starting at $220, scratches by quote.
 > I can do a free test car this week so you see the work.
@@ -126,7 +126,7 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 ### 2. Collision centers
 **Who:** Shop owner or production manager at independent collision shops (not just big chains).
 **Pitch:**
-> "Hey, I'm Adolfo — I do mobile spot paint and bumper repair.
+> "Hey, I'm with Dr. Scratchy — I do mobile spot paint and bumper repair.
 > When you've got a small scuff or scratch on a car that's already in, I can handle it on site so you don't tie up a tech or booth time.
 > Per-job or day rate, invoiced to you.
 > I'm fast, clean, and I don't poach your customers.
@@ -135,7 +135,7 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 ### 3. Fleets (plumbers, HVAC, delivery, rental, property maintenance)
 **Who:** Owner or fleet manager.
 **Pitch:**
-> "Hi, Adolfo with Dr. Scratch — I repair scratches and dents on fleet vans right in your yard.
+> "Hi, this is Dr. Scratchy — I repair scratches and dents on fleet vans right in your yard.
 > Clean trucks look like a better company to your customers.
 > I come once a month, fix what's new, and you get one invoice.
 > Starting-at rates per repair, quoted in writing, no downtime.
@@ -144,7 +144,7 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 ### 4. Property managers & apartment complexes ("Repair Day")
 **Who:** Community manager / leasing office.
 **Pitch:**
-> "Hi, I'm Adolfo — I run a mobile scratch and dent repair service.
+> "Hi, I'm with Dr. Scratchy — I run a mobile scratch and dent repair service.
 > I'd like to host a free 'Repair Day' in your parking lot: residents get fixed on the spot, at their car.
 > It's a resident perk that costs you nothing.
 > I'll bring a flyer for your office and email blast.
@@ -153,7 +153,7 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 ### 5. Exotic & high-line (detail shops, PPF/ceramic shops, car meets)
 **Who:** Detail and PPF shop owners; organizers of Cars & Coffee.
 **Pitch:**
-> "Hey, I'm Adolfo with Dr. Scratch — high-end mobile paint and scratch repair.
+> "Hey, I'm with Dr. Scratchy — high-end mobile paint and scratch repair.
 > Your clients come to you for protection — some of them come in with chips, scratches and curb rash first.
 > I fix it before you film or coat it: factory-match paint, PPF/ceramic-aware, photo-documented.
 > You keep the client, I'm your repair guy.

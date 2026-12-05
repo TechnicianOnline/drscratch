@@ -1,4 +1,4 @@
-"""Build the Dr. Scratch static site: src/*.html bodies -> public/*.html full pages.
+"""Build the Dr. Scratchy static site: src/*.html bodies -> public/*.html full pages.
 Run: python build.py   (no dependencies)"""
 import json, pathlib, shutil
 
@@ -8,16 +8,16 @@ SITE = "https://drscratchy.com"
 PHONE, TEL, SMS = "(951) 933-6030", "tel:+19519336030", "sms:+19519336030"
 
 PAGES = [  # file, nav label, <title>, meta description
-    ("index.html", "Home", "Dr. Scratch | Mobile Scratch & Dent Repair | Riverside County",
+    ("index.html", "Home", "Dr. Scratchy | Mobile Scratch & Dent Repair | Riverside County",
      "Mobile scratch, dent, bumper and paint repair in Riverside County and the Inland Empire. Starting-at flat rates, price in writing, we come to you. Call or text (951) 933-6030."),
-    ("pricing.html", "Prices", "Flat-Rate Prices | Dr. Scratch Mobile Repair",
+    ("pricing.html", "Prices", "Flat-Rate Prices | Dr. Scratchy Mobile Repair",
      "Starting-at prices for paint scratches, key scratches, bumper scuffs, curb rash, headlights and chip fills. Exact price locked in writing before we start. Call or text (951) 933-6030."),
-    ("commercial.html", "Dealers & Fleets", "Dealers, Collision Centers & Fleets | Dr. Scratch",
+    ("commercial.html", "Dealers & Fleets", "Dealers, Collision Centers & Fleets | Dr. Scratchy",
      "Mobile scratch, bumper, wheel and spot paint repair for dealerships, collision centers, fleets, property managers and high-line owners in the Inland Empire."),
-    ("about.html", "About", "About Adolfo Vazquez | Dr. Scratch",
-     "Dr. Scratch is owner-operated by Adolfo Vazquez. Mobile, local, starting-at flat rates, price in writing before work starts."),
-    ("downloads.html", "Downloads", "Downloads: Brochure, Cards & Rate Card | Dr. Scratch",
-     "Download the Dr. Scratch brochure, business cards, flyer and flat-rate card."),
+    ("about.html", "About", "About | Dr. Scratchy",
+     "Dr. Scratchy is owner-operated and Inland Empire local. Mobile, starting-at flat rates, price in writing before work starts."),
+    ("downloads.html", "Downloads", "Downloads: Brochure, Cards & Rate Card | Dr. Scratchy",
+     "Download the Dr. Scratchy brochure, business cards, flyer and flat-rate card."),
 ]
 NAV = ["index.html", "pricing.html", "commercial.html", "about.html", "downloads.html"]
 
@@ -26,10 +26,9 @@ ICON_TEXT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><pa
 
 SCHEMA = {
     "@context": "https://schema.org", "@type": "AutoBodyShop",
-    "name": "Dr. Scratch Mobile Scratch & Dent Repair", "url": SITE + "/",
+    "name": "Dr. Scratchy", "url": SITE + "/",
     "telephone": "+1-951-933-6030", "image": SITE + "/assets/og.jpg", "logo": SITE + "/assets/logo.svg",
-    "priceRange": "$$", "founder": {"@type": "Person", "name": "Adolfo Vazquez"},
-    "areaServed": [{"@type": "AdministrativeArea", "name": "Riverside County, CA"}, {"@type": "Place", "name": "Inland Empire, CA"}],
+    "priceRange": "$$", "areaServed": [{"@type": "AdministrativeArea", "name": "Riverside County, CA"}, {"@type": "Place", "name": "Inland Empire, CA"}],
     "knowsLanguage": ["en", "es"],
     "slogan": "Tired of the eyesore? The Doctor comes to your door.",
     "makesOffer": [
@@ -58,14 +57,14 @@ HEAD = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600;700&family=Big+Shoulders+Display:wght@800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css?v=9">
+<link rel="stylesheet" href="/assets/styles.css?v=10">
 {schema}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="/" aria-label="Dr. Scratch home"><img src="/assets/logo.svg" alt="" width="44" height="44"><span><b>DR. SCRATCH</b><small>Mobile Scratch &amp; Dent Repair</small></span></a>
+    <a class="brand" href="/" aria-label="Dr. Scratchy home"><img src="/assets/logo.svg" alt="" width="44" height="44"><span><b>DR. SCRATCHY</b><small>Mobile Scratch &amp; Dent Repair</small></span></a>
     <nav class="nav" id="nav" aria-label="Main">{nav}</nav>
     <a class="btn btn-red btn-sm" href="{tel}">{iphone}{phone}</a>
     <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">&#9776;</button>
@@ -78,13 +77,13 @@ FOOT = """</main>
 <footer class="foot band">
   <div class="wrap foot-in">
     <div>
-      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="44" height="44"><span><b>DR. SCRATCH</b><small>Mobile Scratch &amp; Dent Repair</small></span></a>
-      <p style="margin-top:14px;max-width:30em">Tired of the eyesore? The Doctor comes to your door. Owner-operated by Adolfo Vazquez. Serving Riverside County and the Inland Empire.</p>
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="44" height="44"><span><b>DR. SCRATCHY</b><small>Mobile Scratch &amp; Dent Repair</small></span></a>
+      <p style="margin-top:14px;max-width:30em">Tired of the eyesore? The Doctor comes to your door. Owner-operated. Serving Riverside County and the Inland Empire.</p>
     </div>
     <div><h4>Call or text</h4><ul><li><a href="{tel}">{phone}</a></li><li><a href="{sms}">Text a photo</a></li><li>Se habla español</li></ul></div>
     <div><h4>Services</h4><ul><li><a href="/pricing.html">Flat-rate prices</a></li><li><a href="/pricing.html#packages">Packages</a></li><li><a href="/commercial.html">Dealers &amp; fleets</a></li><li><a href="/commercial.html#collision">Collision centers</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="/about.html">About Adolfo</a></li><li><a href="/downloads.html">Brochure &amp; cards</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
-    <div class="fine"><span>&copy; {year} Dr. Scratch Mobile Scratch &amp; Dent Repair. All prices are starting-at rates. Exact price confirmed in writing before work begins. $300 minimum service call.</span><span>Cash &middot; Card &middot; Zelle &middot; Venmo &middot; Photos: Pexels stock, real job photos coming</span></div>
+    <div><h4>Company</h4><ul><li><a href="/about.html">About Dr. Scratchy</a></li><li><a href="/downloads.html">Brochure &amp; cards</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
+    <div class="fine"><span>&copy; {year} Dr. Scratchy. All prices are starting-at rates. Exact price confirmed in writing before work begins. $300 minimum service call.</span><span>Cash &middot; Card &middot; Zelle &middot; Venmo &middot; Photos: Pexels stock, real job photos coming</span></div>
   </div>
 </footer>
 <div class="callbar"><a class="btn btn-red" href="{tel}">{iphone}Call</a><a class="btn btn-white" href="{sms}">{itext}Text a photo</a></div>

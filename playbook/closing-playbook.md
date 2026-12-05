@@ -1,4 +1,4 @@
-# Dr. Scratch — Closing Playbook
+# Dr. Scratchy — Closing Playbook
 
 **Goal of every call or text: get a photo, give a price, book a day. In that order. Fast.**
 
@@ -8,7 +8,7 @@ Motto you say out loud: **"Tired of the eyesore? The Doctor comes to your door."
 
 ## 1. Answer the phone
 
-> "Dr. Scratch, this is Adolfo. What happened to the car?"
+> "Dr. Scratchy, this is the Doc. What happened to the car?"
 
 - Answer by the 3rd ring. Missed it? Text back inside 5 minutes (template below). Whoever answers first gets the job.
 - Smile when you talk. Sound busy, not desperate.
@@ -117,51 +117,51 @@ Rule: 3 good customers at full price beat 6 bad ones at half price. Your time is
 ## 10. Text templates (English)
 
 **Missed call / first reply**
-> Hey, it's Adolfo with Dr. Scratch 🔧 Sorry I missed you — I'm on a job. Text me 2 pics of the damage (one close, one from 6 ft back) + your car's year/make/model and I'll send a flat price in a few min.
+> Hey, it's Dr. Scratchy 🔧 Sorry I missed you — I'm on a job. Text me 2 pics of the damage (one close, one from 6 ft back) + your car's year/make/model and I'll send a flat price in a few min.
 
 **Quote**
 > Thanks for the pics. That's a [bumper corner scuff]. Flat rate: **$[400]** — includes paint match, blend & clear. I come to you, about [2–3] hrs. Exact price in writing before I start. I've got [Thu 10am] or [Fri 2pm] — which works?
 
 **Booking confirmation**
-> You're booked ✅ Dr. Scratch — [Thu Dec 10, 10am] at [address]. Job: [bumper scuff], $[400] flat, in writing. Please have the car parked with room to walk around it, shade if possible. Questions? Text me here. — Adolfo (951) 933-6030
+> You're booked ✅ Dr. Scratchy — [Thu Dec 10, 10am] at [address]. Job: [bumper scuff], $[400] flat, in writing. Please have the car parked with room to walk around it, shade if possible. Questions? Text me here. — Dr. Scratchy (951) 933-6030
 
 **Night-before reminder**
-> Reminder: Dr. Scratch tomorrow at [10am] for your [car]. Reply YES to confirm. See you then 👊
+> Reminder: Dr. Scratchy tomorrow at [10am] for your [car]. Reply YES to confirm. See you then 👊
 
 **On my way**
-> On my way — about [20] min out. — Adolfo, Dr. Scratch
+> On my way — about [20] min out. — Dr. Scratchy
 
 **Job done + review ask**
-> All done! Thanks for trusting Dr. Scratch. If you're happy with it, a quick Google review helps my small business a ton: [GOOGLE REVIEW LINK] 🙏 Know anyone with an eyesore? Send them my way.
+> All done! Thanks for trusting Dr. Scratchy. If you're happy with it, a quick Google review helps my small business a ton: [GOOGLE REVIEW LINK] 🙏 Know anyone with an eyesore? Send them my way.
 
 **3-day follow-up (quoted, not booked)**
-> Hey [name], Adolfo from Dr. Scratch. Still want that [scratch] gone? I've got an opening [Wed at 1]. Same locked price, $[400]. Want it?
+> Hey [name], Dr. Scratchy here. Still want that [scratch] gone? I've got an opening [Wed at 1]. Same locked price, $[400]. Want it?
 
 **Last follow-up (day 10)**
 > Last check-in from me — if you still want the [dent] handled, just text "go" and I'll get you on the schedule. Thanks!
 
 **6-month check-in**
-> Hey [name], Adolfo from Dr. Scratch. Hope the [car] is still looking clean. Any new scratches, scuffs or curb rash? Past customers get a free chip fill with their next repair. Just text me a pic.
+> Hey [name], Dr. Scratchy here. Hope the [car] is still looking clean. Any new scratches, scuffs or curb rash? Past customers get a free chip fill with their next repair. Just text me a pic.
 
 ## 11. Textos en español
 
 **Primer mensaje / llamada perdida**
-> Hola, soy Adolfo de Dr. Scratch 🔧 Perdón que no contesté, estoy en un trabajo. Mándame 2 fotos del daño (una de cerca y una de lejos) y el año/marca/modelo del carro, y te mando un precio fijo en unos minutos.
+> Hola, habla Dr. Scratchy 🔧 Perdón que no contesté, estoy en un trabajo. Mándame 2 fotos del daño (una de cerca y una de lejos) y el año/marca/modelo del carro, y te mando un precio fijo en unos minutos.
 
 **Cotización**
 > Gracias por las fotos. Es un [rayón en la esquina de la defensa]. Precio fijo: **$[400]** — incluye igualar la pintura, difuminado y barniz. Yo voy a tu casa, como [2–3] horas. Revisamos el trabajo juntos antes de que pagues. Tengo [jueves 10am] o [viernes 2pm] — ¿cuál te queda mejor?
 
 **Confirmación de cita**
-> Listo ✅ Dr. Scratch — [jueves 10 de dic, 10am] en [dirección]. Trabajo: [rayón en defensa], $[400] precio fijo por escrito. Deja el carro con espacio para caminar alrededor, en sombra si se puede. ¿Preguntas? Mándame mensaje aquí. — Adolfo (951) 933-6030
+> Listo ✅ Dr. Scratchy — [jueves 10 de dic, 10am] en [dirección]. Trabajo: [rayón en defensa], $[400] precio fijo por escrito. Deja el carro con espacio para caminar alrededor, en sombra si se puede. ¿Preguntas? Mándame mensaje aquí. — Dr. Scratchy (951) 933-6030
 
 **Voy en camino**
-> Voy en camino — llego en unos [20] minutos. — Adolfo, Dr. Scratch
+> Voy en camino — llego en unos [20] minutos. — Dr. Scratchy
 
 **Trabajo terminado + reseña**
-> ¡Listo! Gracias por confiar en Dr. Scratch. Si te gustó, una reseña en Google me ayuda muchísimo: [LINK DE RESEÑA] 🙏 ¿Conoces a alguien con un rayón o golpe? Pásale mi número.
+> ¡Listo! Gracias por confiar en Dr. Scratchy. Si te gustó, una reseña en Google me ayuda muchísimo: [LINK DE RESEÑA] 🙏 ¿Conoces a alguien con un rayón o golpe? Pásale mi número.
 
 **Seguimiento (3 días)**
-> Hola [nombre], soy Adolfo de Dr. Scratch. ¿Todavía quieres arreglar ese [rayón]? Tengo espacio el [miércoles a la 1]. Mismo precio fijo, $[400]. ¿Te aparto?
+> Hola [nombre], habla Dr. Scratchy. ¿Todavía quieres arreglar ese [rayón]? Tengo espacio el [miércoles a la 1]. Mismo precio fijo, $[400]. ¿Te aparto?
 
 ---
 

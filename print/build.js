@@ -6,7 +6,7 @@ const logo=r(path.join(D,'..','site','assets','logo.svg'));
 const qr=r(path.join(D,'qr.svg'));
 const head=r(path.join(S,'_head.html')),cardCss=r(path.join(S,'_card.css'));
 const front=r(path.join(S,'_card-front.html')),back=r(path.join(S,'_card-back.html'));
-const tab='<div class="tab"><b>(951) 933-6030</b><span>Dr. Scratch · dents &amp; scratches</span></div>';
+const tab='<div class="tab"><b>(951) 933-6030</b><span>Dr. Scratchy · scratches &amp; bumpers</span></div>';
 const fill=s=>s.replace('<!--HEAD-->',head).replace('<!--CARD_CSS-->',cardCss)
  .replace('<!--CARD_FRONT_X10-->',front.repeat(10)).replace('<!--CARD_BACK_X10-->',back.repeat(10))
  .replace('<!--CARD_FRONT-->',front).replace('<!--CARD_BACK-->',back).replace('<!--TABS-->',tab.repeat(9))

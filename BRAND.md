@@ -1,13 +1,13 @@
-# Dr. Scratch — Brand Source of Truth
+# Dr. Scratchy — Brand Source of Truth
 
 Every page, flyer, card, and script pulls from this file. Change a price here first, then everywhere.
 
 ## Business
-- **Name:** Dr. Scratch — Mobile Scratch & Dent Repair
-- **Owner:** Adolfo Vazquez
+- **Name:** Dr. Scratchy — Mobile Scratch & Dent Repair
+- **Business name (DBA):** Dr. Scratchy. Owner name is NOT published anywhere (Christian, 2026-12-05).
 - **Website:** https://drscratchy.com (main). dritchy.com, www and bro.itcosc.com redirect to it.
 - **Phone / text:** (951) 933-6030 · `tel:+19519336030` · `sms:+19519336030`
-- **Area:** Riverside County & the Inland Empire (Riverside, Corona, Eastvale, Norco, Jurupa Valley, Moreno Valley, Perris, Menifee, Murrieta, Temecula, Lake Elsinore, Hemet) — VERIFY with Adolfo
+- **Area:** Riverside County & the Inland Empire (Riverside, Corona, Eastvale, Norco, Jurupa Valley, Moreno Valley, Perris, Menifee, Murrieta, Temecula, Lake Elsinore, Hemet) — VERIFY with owner
 - **Model:** 100% mobile. We come to the driveway, office lot, apartment, or dealer lot.
 - **Payment:** Cash, card, Zelle, Venmo (VERIFY which he takes)
 - **Languages:** English · Español (VERIFY)
@@ -74,4 +74,4 @@ Long form (site, rate card, brochure):
 - **Idea:** lowrider candy paint + body-shop work order. Premium, Chicano car-culture pride, chrome detail.
 - **Colours:** ink `#0d0d0f`, char `#17171a`, steel `#2b2b30`, chrome `#c8ccd2`, candy red `#d4142a`, deep candy `#7d0a16`, paper `#f5f2ed`, white.
 - **Type:** Big Shoulders Display 800/900 (headings, prices) · Barlow 400/600/700 (body) · Barlow Condensed 600 (labels).
-- **Logo:** red cross-in-circle badge with a white diagonal scratch "stitched" shut + "DR. SCRATCH" wordmark. File: `site/assets/logo.svg`.
+- **Logo:** red cross-in-circle badge with a white diagonal scratch "stitched" shut + "DR. SCRATCHY" wordmark. File: `site/assets/logo.svg`.

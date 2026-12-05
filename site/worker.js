@@ -1,4 +1,4 @@
-// Dr. Scratch edge worker: one canonical host, everything else 301s to it, then static assets.
+// Dr. Scratchy edge worker: one canonical host, everything else 301s to it, then static assets.
 const CANON = 'drscratchy.com';
 export default {
   async fetch(request, env) {

@@ -1,4 +1,4 @@
-# Dr. Scratch — Compliance Checklist (California)
+# Dr. Scratchy — Compliance Checklist (California)
 
 Not legal advice. Get these done before advertising heavy. Items marked **verify** — confirm with the agency.
 
@@ -16,7 +16,7 @@ Not legal advice. Get these done before advertising heavy. Items marked **verify
 - Photos before/after + signed work order = your protection.
 
 ## 3. Business registration
-- **Fictitious Business Name (DBA):** file "Dr. Scratch" with the **Riverside County Assessor-County Clerk-Recorder**, then publish in a local newspaper as required (**verify timing**).
+- **Fictitious Business Name (DBA):** file "Dr. Scratchy" with the **Riverside County Assessor-County Clerk-Recorder**, then publish in a local newspaper as required (**verify timing**).
 - **EIN:** free at irs.gov (needed for a business bank account and hiring later).
 - **City business license:** required by the city where you're based; some cities also require one if you work there regularly (**verify for Riverside, Corona, etc.**).
 - **Seller's permit (CDTFA):** needed if you sell parts or materials (paint, wheels, etc.) as taxable items (**verify how your invoices split labor vs. materials**).

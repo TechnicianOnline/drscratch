@@ -14,7 +14,7 @@
       const name = v('q-name');
       if (!name) { document.getElementById('q-name').focus(); return; }
       const lines = [
-        'Hi Adolfo, quote request from the Dr. Scratch website.',
+        'Hi Dr. Scratchy, quote request from the website.',
         'Name: ' + name,
         v('q-city') && 'City: ' + v('q-city'),
         v('q-car') && 'Car: ' + v('q-car'),
