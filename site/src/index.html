@@ -1,8 +1,10 @@
-<section class="hero band" style="padding-block:clamp(28px,4vw,56px)">
+<section class="hero band" style="padding-block:0">
+  <div class="hero-photo"><img src="/assets/img/hero-buff.jpg" alt="Technician machine-polishing a car's paint" fetchpriority="high"></div>
   <div class="hero-in">
     <div class="hero-copy">
-      <h1>Tired of the eyesore? <span class="l2">The Doctor comes to your door.</span></h1>
-      <p class="lede">Mobile scratch, dent, bumper and paint repair across Riverside County and the Inland Empire. Flat rates locked from your photo. Most jobs cost less than your insurance deductible. Love it or it's free.</p>
+      <h1>Dr. Scratch <span class="l2">The Scratch &amp; Dent Doc</span></h1>
+      <p class="lede" style="font-family:var(--display);font-weight:800;font-size:clamp(24px,2.6vw,34px);line-height:1.1;text-transform:uppercase;color:#fff;margin:20px 0 14px">Tired of the eyesore? The Doctor comes to your door.</p>
+      <p class="lede" style="margin:0 0 30px">Mobile scratch, dent, bumper and paint repair across Riverside County and the Inland Empire. Flat rates locked from your photo. Most jobs cost less than your insurance deductible. Love it or it's free.</p>
       <div class="ctas">
         <a class="btn btn-red" href="{{tel}}">{{iphone}}Call {{phone}}</a>
         <a class="btn btn-ghost" href="#quote">{{itext}}Text a photo, get a price</a>
@@ -11,12 +13,10 @@
         <li>We come to you</li><li>Flat rates, no surprises</li><li>Cash price beats the deductible</li><li>Se habla español</li>
       </ul>
     </div>
-    <div class="scene">{{car}}</div>
   </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div class="strip-in">
-  <span>Scratch, dent, ding or scuff, call the Doc, we fix that stuff</span><span>You call, we roll</span><span>No shop, no stop, no insurance flop</span><span>We don't cover it up, we fix it up</span>
+<div class="strip"><div class="strip-in">
   <span>Scratch, dent, ding or scuff, call the Doc, we fix that stuff</span><span>You call, we roll</span><span>No shop, no stop, no insurance flop</span><span>We don't cover it up, we fix it up</span>
 </div></div>
 
@@ -27,6 +27,8 @@
       <h2>Eyesores we erase in your driveway</h2>
       <p class="lede">No shop drop-off, no rental car, no week without your ride. Most repairs are done in one visit while you work, sleep, or watch the game.</p>
     </div>
+    <div class="svc-wrap">
+    <div class="pic"><img src="/assets/img/paint-buff.jpg" alt="Dual-action polisher on a black car's fender" loading="lazy"></div>
     <div class="svc-grid">
       <article class="svc">
         <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="12" width="48" height="32" rx="6" fill="#2b2b30"/><path d="M10 34 L20 30 L24 32 L34 26 L40 28 L48 22" stroke="#f2283f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
@@ -65,6 +67,7 @@
         <p class="from">From <b>$99</b></p>
       </article>
     </div>
+    </div>
   </div>
 </section>
 
@@ -74,12 +77,15 @@
       <p class="kicker">How it works</p>
       <h2>Photo. Price. Fixed. Paid.</h2>
     </div>
+    <div class="how">
     <ol class="steps">
       <li><h3>Text a photo</h3><p>Snap the damage from 3 feet back and up close. Send it to {{phone}}.</p></li>
       <li><h3>Get a flat price</h3><p>You get a flat rate back, usually the same day. That price is locked before we start.</p></li>
       <li><h3>We come to you</h3><p>Your driveway, your job site, your apartment lot. No trip fee inside our service area.</p></li>
       <li><h3>Love it or it's free</h3><p>Walk the car with us. If it's not right we redo it. Still not right, you don't pay.</p></li>
     </ol>
+    <div class="pic"><img src="/assets/img/driveway.jpg" alt="Car parked in a home driveway" loading="lazy"></div>
+    </div>
   </div>
 </section>
 
@@ -163,10 +169,21 @@
       <h2>From your daily driver to the dealer lot</h2>
     </div>
     <div class="aud">
-      <a href="/pricing.html"><h3>Homeowners</h3><p>Daily drivers, work trucks, the family SUV. Fixed in the driveway.</p><span class="go">Flat-rate prices &rarr;</span></a>
-      <a href="/commercial.html#fleets"><h3>Properties &amp; fleets</h3><p>Apartment complexes, office parks and company vehicles. On-site repair days.</p><span class="go">Set up a repair day &rarr;</span></a>
-      <a href="/commercial.html#dealers"><h3>Dealers</h3><p>Used-car recon on your lot. Faster front-line ready, lower cost per unit.</p><span class="go">Dealer rates &rarr;</span></a>
-      <a href="/commercial.html#collision"><h3>Collision &amp; high-line</h3><p>Sublet PDR and spot repair for shops. Careful work on exotics and high-line.</p><span class="go">Shop &amp; exotic work &rarr;</span></a>
+      <a href="/pricing.html"><img src="/assets/img/driveway.jpg" alt="Car in a home driveway" loading="lazy"><span class="t"><h3>Homeowners</h3><p>Daily drivers, work trucks, the family SUV. Fixed in the driveway.</p><span class="go">Flat-rate prices &rarr;</span></span></a>
+      <a href="/commercial.html#fleets"><img src="/assets/img/palm-house.jpg" alt="House with palm trees and a parked car" loading="lazy"><span class="t"><h3>Properties &amp; fleets</h3><p>Apartment complexes, office parks and company vehicles. On-site repair days.</p><span class="go">Set up a repair day &rarr;</span></span></a>
+      <a href="/commercial.html#dealers"><img src="/assets/img/dealer-lot.jpg" alt="Rows of SUVs on a dealership lot" loading="lazy"><span class="t"><h3>Dealers</h3><p>Used-car recon on your lot. Faster front-line ready, lower cost per unit.</p><span class="go">Dealer rates &rarr;</span></span></a>
+      <a href="/commercial.html#collision"><img src="/assets/img/exotic-palms.jpg" alt="Lamborghini Huracán parked by palm trees" loading="lazy"><span class="t"><h3>Collision &amp; high-line</h3><p>Sublet PDR and spot repair for shops. Careful work on exotics and high-line.</p><span class="go">Shop &amp; exotic work &rarr;</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band photo-band" id="area">
+  <img src="/assets/img/rubidoux.jpg" alt="Mount Rubidoux in Riverside, California" loading="lazy">
+  <div class="wrap" style="max-width:var(--wrap)">
+    <div style="max-width:640px;display:grid;gap:16px">
+      <p class="kicker">Local. Riverside County proud.</p>
+      <h2>Your neighborhood body guy, on wheels.</h2>
+      <p class="lede">Riverside, Corona, Eastvale, Norco, Jurupa Valley, Moreno Valley, Perris, Menifee, Murrieta, Temecula, Lake Elsinore, Hemet and the rest of the Inland Empire. No trip fee inside the area.</p>
     </div>
   </div>
 </section>
@@ -214,7 +231,7 @@
       <details><summary>Should I go through insurance instead?</summary><p>Do the math. If the repair costs less than your deductible, a claim gets you nothing and can raise your premium. If you still want to file, we give you an itemized invoice with before and after photos.</p></details>
       <details><summary>What if I'm not happy?</summary><p>You walk the car with us before you pay. If it's not right we redo it. If we still can't make it right, you don't pay. That's the guarantee.</p></details>
       <details><summary>What can't you fix on site?</summary><p>Major collision damage, structural or frame work, and full-car repaints belong in a body shop, and we'll tell you so instead of taking your money. Large hail jobs and deep creases get quoted from photos.</p></details>
-      <details><summary>How do I pay?</summary><p>Cash, card or Zelle when the job is done and you're happy with it. Bigger jobs may need a small deposit to hold the appointment.</p></details>
+      <details><summary>How do I pay?</summary><p>Cash, card, Zelle or Venmo when the job is done and you're happy with it. Bigger jobs may need a small deposit to hold the appointment.</p></details>
     </div>
   </div>
 </section>

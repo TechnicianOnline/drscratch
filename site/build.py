@@ -27,7 +27,7 @@ ICON_TEXT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><pa
 SCHEMA = {
     "@context": "https://schema.org", "@type": "AutoBodyShop",
     "name": "Dr. Scratch Mobile Scratch & Dent Repair", "url": SITE + "/",
-    "telephone": "+1-951-933-6030", "image": SITE + "/assets/og.png", "logo": SITE + "/assets/logo.svg",
+    "telephone": "+1-951-933-6030", "image": SITE + "/assets/og.jpg", "logo": SITE + "/assets/logo.svg",
     "priceRange": "$$", "founder": {"@type": "Person", "name": "Adolfo Vazquez"},
     "areaServed": [{"@type": "AdministrativeArea", "name": "Riverside County, CA"}, {"@type": "Place", "name": "Inland Empire, CA"}],
     "knowsLanguage": ["en", "es"],
@@ -53,13 +53,13 @@ HEAD = """<!doctype html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{site}/assets/og.png">
+<meta property="og:image" content="{site}/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600;700&family=Big+Shoulders+Display:wght@800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css?v=3">
+<link rel="stylesheet" href="/assets/styles.css?v=4">
 {schema}
 </head>
 <body>
@@ -85,7 +85,7 @@ FOOT = """</main>
     <div><h4>Call or text</h4><ul><li><a href="{tel}">{phone}</a></li><li><a href="{sms}">Text a photo</a></li><li>Se habla español</li></ul></div>
     <div><h4>Services</h4><ul><li><a href="/pricing.html">Flat-rate prices</a></li><li><a href="/pricing.html#packages">Packages</a></li><li><a href="/commercial.html">Dealers &amp; fleets</a></li><li><a href="/commercial.html#collision">Collision centers</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="/about.html">About Adolfo</a></li><li><a href="/about.html#guarantee">Love-it-or-it's-free guarantee</a></li><li><a href="/downloads.html">Brochure &amp; cards</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
-    <div class="fine"><span>&copy; {year} Dr. Scratch Mobile Scratch &amp; Dent Repair. All prices are starting flat rates, confirmed from your photo before work begins.</span><span>Cash &middot; Card &middot; Zelle</span></div>
+    <div class="fine"><span>&copy; {year} Dr. Scratch Mobile Scratch &amp; Dent Repair. All prices are starting flat rates, confirmed from your photo before work begins.</span><span>Cash &middot; Card &middot; Zelle &middot; Venmo &middot; Photos: Pexels stock, real job photos coming</span></div>
   </div>
 </footer>
 <div class="callbar"><a class="btn btn-red" href="{tel}">{iphone}Call</a><a class="btn btn-white" href="{sms}">{itext}Text a photo</a></div>

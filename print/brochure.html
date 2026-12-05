@@ -1,0 +1,223 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dr. Scratch — Tri-fold Brochure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&display=block" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0f;--char:#17171a;--steel:#2b2b30;--chrome:#c8ccd2;--candy:#d4142a;--deep:#7d0a16;--paper:#f5f2ed}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Barlow,Arial,sans-serif;color:var(--ink);background:#555}
+.disp{font-family:"Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em;line-height:.95}
+.cond{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+.page{position:relative;overflow:hidden;break-after:page;page-break-after:always}
+.page:last-child{break-after:auto;page-break-after:auto}
+svg{display:block}
+@media screen{body{display:flex;flex-direction:column;gap:0}}
+</style>
+
+<style>
+@page{size:11in 8.5in;margin:0}
+.sheet{width:11in;height:8.5in;display:grid;grid-template-columns:repeat(3,1fr);background:#fff}
+.panel{position:relative;padding:.32in .3in;overflow:hidden;display:flex;flex-direction:column}
+.dark{background:radial-gradient(110% 70% at 50% 0%,#2a2a30 0%,var(--ink) 65%);color:#fff}
+.red{background:linear-gradient(165deg,#e3203a 0%,var(--candy) 45%,var(--deep) 100%);color:#fff}
+.paper{background:var(--paper)}
+h2{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;font-size:26pt;line-height:.95;letter-spacing:-.01em}
+h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:12pt;line-height:1.1}
+p,li,td{font-size:9.2pt;line-height:1.38}
+.kicker{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:10pt;color:var(--candy)}
+.dark .kicker,.red .kicker{color:var(--chrome)}
+/* cover */
+.cover{align-items:center;text-align:center;justify-content:space-between}
+.cover .badge{width:2.05in;height:2.05in;margin-top:.15in;filter:drop-shadow(0 .06in .1in rgba(0,0,0,.6))}
+.cover .name{font-size:44pt;font-weight:900;margin-top:.12in}
+.cover .sub{font-size:12pt;font-weight:600;color:var(--chrome);margin-top:3pt}
+.cover .motto{font-size:27pt;font-weight:800;line-height:1}
+.cover .motto span{display:block}
+.cover .motto .r{color:#ff3a50}
+.cover .chrome{height:2pt;width:1.2in;background:linear-gradient(90deg,#6c727b,#f4f5f7,#6c727b);margin:.14in auto}
+.cover .ph{font-size:30pt;font-weight:800}
+.cover .cta{font-size:10.5pt;font-weight:600;color:var(--chrome)}
+/* back cover */
+.contact{justify-content:space-between;text-align:center;align-items:center}
+.contact .big{font-size:38pt;font-weight:900;color:var(--ink);white-space:nowrap}
+.contact .callout{font-size:12pt;font-weight:700}
+.qr{width:1.35in;height:1.35in;padding:.06in;background:#fff;border:1.5pt solid var(--ink);border-radius:4pt}
+.qr svg{width:100%;height:100%}
+.contact .area{font-size:9pt;line-height:1.45}
+.contact .tag{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:9.5pt;padding:3pt 8pt;border-radius:3pt;margin:2pt}
+.contact .rhyme{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:15pt;line-height:1.05;color:var(--candy)}
+/* flap */
+.flap h2{font-size:30pt}
+.flap .lead{font-size:11pt;font-weight:600;margin-top:.12in}
+.flap .math{margin:.16in 0;background:rgba(0,0,0,.28);border:1pt solid rgba(255,255,255,.35);border-radius:5pt;padding:.12in .14in}
+.flap .math div{display:flex;justify-content:space-between;font-size:9.6pt;font-weight:600;line-height:1.7}
+.flap .math .tot{border-top:1pt solid rgba(255,255,255,.5);margin-top:3pt;padding-top:3pt;font-size:10.5pt}
+.flap .guar{margin-top:auto;background:var(--ink);border-radius:6pt;padding:.16in;border:1.5pt solid var(--chrome)}
+.flap .guar h3{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:24pt;line-height:1}
+.flap .guar p{margin-top:5pt}
+.flap .fixup{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:14pt;margin-top:.12in;text-align:center}
+/* inside */
+.steps{list-style:none;margin-top:.12in}
+.steps li{display:grid;grid-template-columns:.42in 1fr;gap:.06in;margin-bottom:.17in;align-items:start}
+.steps .n{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:34pt;line-height:.9;color:var(--candy)}
+.steps h3{font-size:13.5pt}
+.steps p{font-size:9.8pt;color:#333}
+.rh{margin-top:auto;font-weight:800;font-size:15pt;line-height:1.05;color:var(--candy);padding-bottom:.14in}
+.fix{border-top:2pt solid var(--ink);padding-top:.1in}
+.fix ul{list-style:none;columns:1}
+.fix li{font-size:9pt;line-height:1.36;padding:2.2pt 0;border-bottom:.5pt solid #d9d4cc}
+.fix li b{font-weight:700}
+table{width:100%;border-collapse:collapse;margin-top:.08in}
+td{padding:2.6pt 0;border-bottom:.6pt solid #d9d4cc;vertical-align:baseline}
+td.p{text-align:right;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:12.5pt;white-space:nowrap;padding-left:6pt}
+td small{font-size:7.6pt;color:#666;display:block;line-height:1.2}
+.pk{margin-top:.14in;background:var(--ink);color:#fff;border-radius:5pt;padding:.1in .13in}
+.pk h3{color:#fff}
+.pk .row{display:grid;grid-template-columns:1fr auto;gap:2pt 8pt;padding:4pt 0;border-bottom:.5pt solid #3a3a40}
+.pk .row:last-child{border:0}
+.pk .row b{font-size:10pt}
+.pk .row span{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:14pt;color:#ff4d61;grid-row:span 2;align-self:center}
+.pk .row i{font-style:normal;font-size:8pt;color:var(--chrome);line-height:1.25}
+.fine{font-size:7.8pt;color:#555;margin-top:.08in;line-height:1.35}
+.biz{list-style:none;margin-top:.1in}
+.biz li{padding:.11in 0;border-bottom:.6pt solid #3a3a40}
+.biz h3{color:#fff;font-size:14pt}
+.biz p{font-size:9.8pt;color:#d6d8dc}
+.close{margin-top:auto;background:linear-gradient(160deg,var(--candy),var(--deep));border-radius:6pt;padding:.14in;text-align:center}
+.close .r{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:15pt;line-height:1.05}
+.close .ph{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:26pt;margin-top:4pt}
+</style></head><body>
+
+<!-- OUTSIDE: [flap] [back cover] [front cover] -->
+<div class="page sheet">
+ <section class="panel red flap">
+  <div class="kicker">Skip the claim</div>
+  <h2>We hate insurance too.</h2>
+  <p class="lead">Most of our jobs cost less than a $500–$1,000 deductible. Pay cash, keep the claim off your record, keep your rates down.</p>
+  <div class="math cond">
+   <div><span>Typical deductible</span><span>$500–$1,000</span></div>
+   <div><span>Bumper scuff, cash</span><span>$349</span></div>
+   <div><span>Door ding, cash</span><span>$129</span></div>
+   <div class="tot"><span>Claim on your record</span><span>None</span></div>
+  </div>
+  <p>Rather file? We hand you an itemized invoice to submit.</p>
+  <div class="guar">
+   <h3>Love it or it's free.</h3>
+   <p>If the repair isn't right, we redo it. If we still can't make it right, you don't pay.</p>
+  </div>
+  <div class="fixup">We don't cover it up. We fix it up.</div>
+ </section>
+
+ <section class="panel paper contact">
+  <div>
+   <div class="kicker">Call or text — we come to you</div>
+   <div class="big disp">(951) 933-6030</div>
+   <div class="callout">Text a photo. Get a price fast.</div>
+  </div>
+  <div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h25v25H0z"/><path stroke="#0d0d0f" d="M0 0.5h7m3 0h2m4 0h1m1 0h7M0 1.5h1m5 0h1m2 0h2m1 0h2m1 0h2m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m3 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h3m2 0h4m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h4m4 0h1M0 8.5h1m1 0h5m2 0h1m3 0h2m3 0h5M1 9.5h5m4 0h1m1 0h1m3 0h2m1 0h1m3 0h1M1 10.5h1m1 0h1m1 0h2m2 0h2m2 0h1m1 0h2m1 0h1m1 0h2m1 0h2M2 11.5h1m2 0h1m1 0h6m1 0h1m9 0h1M1 12.5h3m2 0h1m2 0h2m2 0h3m1 0h2m1 0h1m1 0h3M0 13.5h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1M0 14.5h1m4 0h6m2 0h3m1 0h1m1 0h3m1 0h2M0 15.5h1m1 0h1m4 0h1m1 0h1m2 0h1m1 0h4m1 0h2m3 0h1M0 16.5h1m1 0h1m3 0h2m1 0h2m1 0h9m1 0h1M8 17.5h1m1 0h1m2 0h1m2 0h1m3 0h2M0 18.5h7m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3M0 19.5h1m5 0h1m1 0h1m1 0h2m2 0h1m1 0h1m3 0h2M0 20.5h1m1 0h3m1 0h1m1 0h4m3 0h6m1 0h3M0 21.5h1m1 0h3m1 0h1m1 0h2m2 0h2m4 0h1m1 0h5M0 22.5h1m1 0h3m1 0h1m1 0h3m2 0h4m4 0h2m1 0h1M0 23.5h1m5 0h1m2 0h1m2 0h2m1 0h3m1 0h3m2 0h1M0 24.5h7m1 0h2m2 0h1m1 0h1m4 0h6"/></svg>
+</div>
+  <div class="cond" style="font-size:9pt;font-weight:600;margin-top:-.1in">Scan for the full price list · bro.itcosc.com</div>
+  <div class="area"><b>Serving Riverside County &amp; the Inland Empire</b><br>Riverside · Corona · Eastvale · Norco · Jurupa Valley · Moreno Valley · Perris · Menifee · Murrieta · Temecula · Lake Elsinore · Hemet</div>
+  <div class="cond"><span class="tag">Cash</span><span class="tag">Card</span><span class="tag">Zelle</span><span class="tag">Venmo</span><span class="tag">Se habla español</span></div>
+  <div class="rhyme">Scratch, dent, ding or scuff —<br>call the Doc, we fix that stuff.</div>
+ </section>
+
+ <section class="panel dark cover">
+  <div style="display:flex;flex-direction:column;align-items:center">
+   <div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+   <div class="name disp">DR. SCRATCH</div>
+   <div class="sub cond">Mobile Scratch &amp; Dent Repair</div>
+  </div>
+  <div class="motto disp"><span>Tired of the eyesore?</span><span class="r">The Doctor comes</span><span class="r">to your door.</span></div>
+  <div><div class="chrome"></div><div class="ph disp">(951) 933-6030</div><div class="cta cond">Call or text · Flat rates · Love it or it's free</div></div>
+ </section>
+</div>
+
+<!-- INSIDE: [how it works + services] [menu] [commercial] -->
+<div class="page sheet">
+ <section class="panel">
+  <div class="kicker">No shop. No stop. No insurance flop.</div>
+  <h2>How it works</h2>
+  <ol class="steps">
+   <li><span class="n">1</span><div><h3>Text a photo</h3><p>Snap the damage, text it to (951) 933-6030.</p></div></li>
+   <li><span class="n">2</span><div><h3>Get a locked flat price</h3><p>Quoted from your photo and locked before we start. No surprise add-ons.</p></div></li>
+   <li><span class="n">3</span><div><h3>We come to you</h3><p>Driveway, office lot, apartment, or dealer lot. You keep your day.</p></div></li>
+   <li><span class="n">4</span><div><h3>Love it or it's free</h3><p>Not right? We redo it. Still not right? You don't pay.</p></div></li>
+  </ol>
+  <div class="rh disp">Key it, ding it, scuff it, scrape it — the Doctor's here to erase it.</div>
+  <div class="fix">
+   <h3>What the Doctor fixes</h3>
+   <ul>
+    <li><b>Door dings &amp; dents</b> — paintless dent repair, factory paint stays</li>
+    <li><b>Paint &amp; key scratches</b> — touch-up, blend &amp; clear</li>
+    <li><b>Bumper scuffs &amp; scrapes</b> — corners, cracks, refinish</li>
+    <li><b>Wheel curb rash</b> — sanded, filled, color-matched</li>
+    <li><b>Headlights</b> — yellow &amp; foggy to clear</li>
+    <li><b>Chips</b> — door edges &amp; mirror caps</li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="panel paper">
+  <div class="kicker">Flat rates · starting at · locked after your photo</div>
+  <h2>The price menu</h2>
+  <table>
+   <tr><td>Scuff &amp; light scratch buff-out <small>per panel</small></td><td class="p">$149</td></tr>
+   <tr><td>Paint scratch repair <small>touch-up, blend &amp; clear · per panel</small></td><td class="p">$349</td></tr>
+   <tr><td>Key scratch repair <small>per panel</small></td><td class="p">$399</td></tr>
+   <tr><td>Bumper scuff / corner repair</td><td class="p">$349</td></tr>
+   <tr><td>Bumper scrape &amp; crack refinish</td><td class="p">$449</td></tr>
+   <tr><td>Door ding PDR <small>up to 1" · each extra, same visit $65</small></td><td class="p">$129</td></tr>
+   <tr><td>Medium dent PDR <small>1"–3"</small></td><td class="p">$249</td></tr>
+   <tr><td>Large dent / body-line crease</td><td class="p">from $399</td></tr>
+   <tr><td>Wheel curb rash <small>per wheel · all 4 for $499</small></td><td class="p">$149</td></tr>
+   <tr><td>Headlight restoration <small>pair</small></td><td class="p">$129</td></tr>
+   <tr><td>Door-edge / mirror chip repair</td><td class="p">$99</td></tr>
+  </table>
+  <div class="pk">
+   <h3>Packages</h3>
+   <div class="row"><b>Eyesore Eraser</b><span>$499</span><i>Any 3 small repairs, one visit</i></div>
+   <div class="row"><b>Lease Return Ready</b><span>$699</span><i>Inspection + up to 4 repairs to dodge turn-in charges</i></div>
+   <div class="row"><b>Sell-It-Ready</b><span>$899</span><i>Bumper + 2 panels + headlights — max resale</i></div>
+  </div>
+  <p class="fine">$149 minimum service call. $0 trip fee inside our service area. Hail, collision, full-panel repaint and exotics: quoted by photo.</p>
+ </section>
+
+ <section class="panel dark">
+  <div class="kicker">Commercial · Fleet · Collision · Exotic</div>
+  <h2>Big lots. Big jobs.</h2>
+  <ul class="biz">
+   <li><h3>Dealerships</h3><p>Lot recon on a weekly route. PDR, bumpers, wheels — front-line ready without the sublet runaround.</p></li>
+   <li><h3>Collision centers</h3><p>Sublet PDR &amp; spot repair. Save the R&amp;I and the booth time. Per job or day rate.</p></li>
+   <li><h3>Fleets &amp; property managers</h3><p>On-site Repair Days at the yard, office park or apartment complex.</p></li>
+   <li><h3>Exotic &amp; high-line</h3><p>PPF- and ceramic-aware. Factory-match paint. Every step photo-documented.</p></li>
+  </ul>
+  <p class="fine" style="color:var(--chrome)">Volume rates by quote. Call for a lot walk.</p>
+  <div class="close"><div class="r">You call, we roll.<br>Eyesore gone, car looks whole.</div><div class="ph">(951) 933-6030</div></div>
+ </section>
+</div>
+</body></html>

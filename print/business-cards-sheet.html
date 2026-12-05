@@ -1,0 +1,399 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dr. Scratch — Card Sheet (10-up)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Big+Shoulders+Display:wght@700;800;900&display=block" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0f;--char:#17171a;--steel:#2b2b30;--chrome:#c8ccd2;--candy:#d4142a;--deep:#7d0a16;--paper:#f5f2ed}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Barlow,Arial,sans-serif;color:var(--ink);background:#555}
+.disp{font-family:"Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em;line-height:.95}
+.cond{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+.page{position:relative;overflow:hidden;break-after:page;page-break-after:always}
+.page:last-child{break-after:auto;page-break-after:auto}
+svg{display:block}
+@media screen{body{display:flex;flex-direction:column;gap:0}}
+</style>
+<style>
+.card{--b:0in;position:relative;overflow:hidden;width:calc(3.5in + 2*var(--b));height:calc(2in + 2*var(--b))}
+.front{background:radial-gradient(120% 90% at 10% 0%,#25252b 0%,var(--ink) 60%);color:#fff}
+.front .slash{position:absolute;inset:0;background:linear-gradient(160deg,#f2283f 0%,var(--candy) 45%,var(--deep) 100%);clip-path:polygon(75% 0,100% 0,100% 100%,61% 100%)}
+.front .chromeline{position:absolute;inset:0;background:linear-gradient(180deg,#f4f5f7,#8d939b 50%,#e6e8eb);clip-path:polygon(74% 0,75% 0,61% 100%,60% 100%)}
+.front .badge{position:absolute;width:.98in;height:.98in;right:calc(var(--b) + .14in);top:calc(var(--b) + .51in);filter:drop-shadow(0 .03in .05in rgba(0,0,0,.45))}
+.front .id{position:absolute;left:calc(var(--b) + .18in);top:calc(var(--b) + .17in)}
+.front .name{font-size:25pt;font-weight:900;color:#fff}
+.front .sub{font-size:8pt;font-weight:600;color:var(--chrome);letter-spacing:.02em;margin-top:2pt}
+.front .rule{width:.42in;height:2pt;background:var(--candy);margin-top:5pt}
+.front .bottom{position:absolute;left:calc(var(--b) + .18in);bottom:calc(var(--b) + .15in)}
+.front .person{font-size:9pt;font-weight:600;color:#fff}
+.front .role{font-size:7pt;color:var(--chrome);font-weight:500}
+.front .phone{font-size:21pt;font-weight:800;color:#fff;margin-top:3pt;white-space:nowrap}
+.front .cta{font-size:7.5pt;font-weight:600;color:var(--chrome);margin-top:1pt}
+.back{background:linear-gradient(150deg,#e3203a 0%,var(--candy) 40%,var(--deep) 100%);color:#fff}
+.back .in{position:absolute;inset:calc(var(--b) + .15in) calc(var(--b) + .17in)}
+.back .motto{font-size:14.5pt;font-weight:800}
+.back .motto span{display:block}
+.back .cols{display:grid;grid-template-columns:1fr 1.5in;gap:.12in;margin-top:.1in}
+.back ul{list-style:none;font-size:7.6pt;font-weight:600;line-height:1.5}
+.back li::before{content:"";display:inline-block;width:4pt;height:4pt;background:#fff;transform:rotate(45deg);margin:0 5pt 1pt 0}
+.back .promise{background:var(--ink);border:1pt solid var(--chrome);border-radius:4pt;padding:4pt 6pt;font-size:7.3pt;font-weight:700;line-height:1.45}
+.back .promise b{color:#ff4d61;font-weight:700}
+.back .foot{position:absolute;left:0;right:0;bottom:0;font-size:7.4pt;font-weight:600;display:flex;justify-content:space-between;border-top:.75pt solid rgba(255,255,255,.45);padding-top:3pt}
+</style>
+
+<style>@page{size:8.5in 11in;margin:0}
+.sheet{width:8.5in;height:11in;background:#fff;padding:.5in .75in;display:grid;grid-template-columns:3.5in 3.5in;grid-template-rows:repeat(5,2in);position:relative}
+.sheet .card{outline:.25pt dashed #bbb}
+.note{position:absolute;left:.75in;bottom:.2in;font:7pt Barlow,Arial,sans-serif;color:#777}</style></head><body>
+<div class="page sheet"><section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<section class="card front"><div class="slash"></div><div class="chromeline"></div>
+<div class="badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dr. Scratch badge">
+  <defs>
+    <radialGradient id="candy" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f2283f"/>
+      <stop offset=".55" stop-color="#d4142a"/>
+      <stop offset="1" stop-color="#7d0a16"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/>
+      <stop offset=".45" stop-color="#9aa0a8"/>
+      <stop offset=".55" stop-color="#e6e8eb"/>
+      <stop offset="1" stop-color="#6c727b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#chrome)"/>
+  <circle cx="60" cy="60" r="51" fill="url(#candy)"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="47" y="24" width="26" height="72" rx="5" fill="#fff"/>
+  <rect x="24" y="47" width="72" height="26" rx="5" fill="#fff"/>
+  <g stroke="#0d0d0f" stroke-linecap="round">
+    <path d="M31 89 L89 31" stroke-width="5"/>
+    <path d="M36 78 L48 90 M46 68 L58 80 M56 58 L68 70 M66 48 L78 60 M76 38 L88 50" stroke-width="3.2"/>
+  </g>
+</svg>
+</div>
+<div class="id"><div class="name disp">DR. SCRATCH</div><div class="sub cond">Mobile Scratch &amp; Dent Repair</div><div class="rule"></div></div>
+<div class="bottom"><div class="person">Adolfo Vazquez</div><div class="role cond">Owner · Repair Tech</div><div class="phone disp">(951) 933-6030</div><div class="cta cond">Call or text — we come to you</div></div>
+</section>
+<div class="note">Print at 100% (no scaling) on 8.5×11 cardstock. Cut on dashed lines. Fronts only — for double-sided use business-card.pdf with a print shop.</div></div>
+<div class="page sheet"><section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<section class="card back"><div class="in">
+<div class="motto disp"><span>Tired of the eyesore?</span><span>The Doctor comes to your door.</span></div>
+<div class="cols"><ul class="cond"><li>Door dings &amp; dents</li><li>Paint &amp; key scratches</li><li>Bumper scuffs &amp; scrapes</li><li>Wheel curb rash</li><li>Headlight restoration</li></ul>
+<div class="promise cond"><div><b>✓</b> Love it or it's free</div><div><b>✓</b> Cash price beats your deductible</div><div><b>✓</b> Se habla español</div></div></div>
+<div class="foot cond"><span>Flat rates · Mobile · bro.itcosc.com</span><span>(951) 933-6030</span></div>
+</div></section>
+<div class="note">Backs — print on the reverse of the fronts sheet, flip on long edge.</div></div>
+</body></html>
