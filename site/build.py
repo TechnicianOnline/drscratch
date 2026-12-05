@@ -1,10 +1,11 @@
 """Build the Dr. Scratchy static site: src/*.html bodies -> public/*.html full pages.
 Run: python build.py   (no dependencies)"""
-import json, pathlib, shutil
+import json, pathlib, re, shutil, time
 
 ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "public"
 SITE = "https://drscratchy.com"
+BUILD = str(int(time.time()))
 PHONE, TEL, SMS = "(951) 933-6030", "tel:+19519336030", "sms:+19519336030"
 
 PAGES = [  # file, nav label, <title>, meta description
@@ -124,6 +125,7 @@ def build():
         body = (SRC / f).read_text(encoding="utf-8")
         for k, v in dict(common, car=car).items():
             body = body.replace("{{" + k + "}}", v)
+        body = re.sub(r'(/assets/thumbs/[\w-]+\.jpg|/downloads/[\w-]+\.(?:pdf|png))(?=")', lambda m: m.group(1) + "?v=" + BUILD, body)
         url = SITE + ("/" if f == "index.html" else "/" + f)
         urls.append(url)
         schema = ('<script type="application/ld+json">' + json.dumps(SCHEMA) + "</script>") if f == "index.html" else ""
