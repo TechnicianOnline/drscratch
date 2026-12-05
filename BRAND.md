@@ -5,6 +5,7 @@ Every page, flyer, card, and script pulls from this file. Change a price here fi
 ## Business
 - **Name:** Dr. Scratch — Mobile Scratch & Dent Repair
 - **Owner:** Adolfo Vazquez
+- **Website:** https://drscratchy.com (main). dritchy.com, www and bro.itcosc.com redirect to it.
 - **Phone / text:** (951) 933-6030 · `tel:+19519336030` · `sms:+19519336030`
 - **Area:** Riverside County & the Inland Empire (Riverside, Corona, Eastvale, Norco, Jurupa Valley, Moreno Valley, Perris, Menifee, Murrieta, Temecula, Lake Elsinore, Hemet) — VERIFY with Adolfo
 - **Model:** 100% mobile. We come to the driveway, office lot, apartment, or dealer lot.
@@ -15,51 +16,57 @@ Every page, flyer, card, and script pulls from this file. Change a price here fi
 > **Tired of the eyesore? The Doctor comes to your door.**
 
 ## Rhymes / taglines (rotate across materials)
-- Scratch, dent, ding or scuff — call the Doc, we fix that stuff.
+- Scratch, dent, scrape or scuff — call the Doc, we fix that stuff.
 - You call, we roll. Eyesore gone, car looks whole.
 - No shop, no stop, no insurance flop.
-- Key it, ding it, scuff it, scrape it — the Doctor's here to erase it.
+- Key it, scrape it, scuff it, chip it — call the Doc and we'll fix it.
 - We don't cover it up. We fix it up.
 - Spanish: **¿Rayón o golpe? El Doctor llega a tu puerta.**
 
 ## Positioning
 - Premium, not cheap. "We're not the cheapest. We're the ones you don't have to call back."
 - Flat rates. Price quoted from a photo, locked before we start. No surprise add-ons.
-- Insurance angle: "We hate insurance too." Most jobs cost less than a $500–$1,000 deductible. Pay cash, keep the claim off your record, keep your rates down. If he wants insurance, we hand him an itemized invoice to submit.
-- Guarantee: **Love it or it's free.** If the repair isn't right, we redo it. If we still can't make it right, you don't pay. (Adolfo must honor this — it is a written promise.)
-- Long game: dealerships, collision centers (sublet PDR & spot repair), fleets, property managers, and high-line / exotic owners.
+- Insurance angle: "We hate insurance too." Every single-panel repair starts under a typical $1,000 deductible, and a claim can raise premiums for years. Pay cash, keep the claim off your record, keep your rates down. If he wants insurance, we hand him an itemized invoice to submit.
+- **NO guarantee / NO money-back / NO "love it or it's free".** Removed 2026-12-05 per Christian. Process only: exact price in writing before work starts, walk-around sign-off before payment.
+- Long game: dealerships, collision centers (sublet spot paint & bumper repair), fleets, property managers, and high-line / exotic owners.
 
-## Flat-rate menu (residential) — "starting at", locked after photo
-| Service | Price |
+## Flat-rate menu (residential) — ALL prices are "STARTING AT", locked after photo
+Set 2026-12-05 by Christian (final): "starting at around $300 for everything — starting at is key." Low anchor, real price set after photo/inspection.
+
+| Service | Starting at |
 |---|---|
-| Scuff & light scratch buff-out (per panel) | $149 |
-| Paint scratch repair — touch-up, blend & clear (per panel) | $349 |
-| Key scratch repair (per panel) | $399 |
-| Bumper scuff / corner repair | $349 |
-| Bumper scrape & crack refinish | $449 |
-| Door ding — paintless dent repair (up to 1") | $129 |
-| Each extra ding, same visit | $65 |
-| Medium dent PDR (1"–3") | $249 |
-| Large dent / body-line crease PDR | from $399 |
-| Wheel curb rash (per wheel) | $149 |
-| Wheel curb rash — all 4 | $499 |
-| Headlight restoration (pair) | $129 |
-| Door-edge / mirror chip repair | $99 |
+| Scuff & light scratch buff-out (per panel) | $250 |
+| Paint scratch repair — fill, color-match, blend & clear (per panel) | $300 |
+| Key scratch repair (per panel) | $300 |
+| Bumper scuff / corner repair | $300 |
+| Bumper scrape & crack refinish | $300 |
+| Wheel curb rash (per wheel) | $350 |
+| Wheel curb rash — all 4 | $1,200 |
+| Headlight restoration (pair) | $250 |
+| Chip & door-edge fill (touch-up fill, per area) | $150 |
 
 **Packages**
-| Package | Price | What's in it |
+| Package | Starting at | What's in it |
 |---|---|---|
-| Eyesore Eraser | $499 | Any 3 small repairs (dings, scuffs, chips) one visit |
-| Lease Return Ready | $699 | Inspection + up to 4 repairs to dodge turn-in charges |
-| Sell-It-Ready | $899 | Bumper + 2 panels + headlights — max resale |
+| Eyesore Eraser | $549 | Any 3 small repairs one visit (scuff buff-outs, chip fills, headlights) |
+| Lease Return Ready | $999 | Inspection + up to 4 repairs to dodge turn-in charges |
+| Sell-It-Ready | $1,099 | Bumper + 2 panels + headlights — max resale |
 
-- **Minimum service call:** $149
+- **Minimum service call:** $300 (chip fills and other small items are add-ons inside a visit)
 - **Trip fee:** $0 inside service area. Outside area: quoted.
-- **Hail, collision, full panel repaint, exotic/high-line:** quote by photo.
+- **Dents, hail, collision, full panel repaint, exotic/high-line:** quote by photo.
+- **NO paintless dent repair (PDR) and NO door-ding service.** Removed 2026-12-05 per Christian. Never list them anywhere.
+- **Insurance claim wording must stay true:** every single-panel menu item starts under a typical $1,000 deductible. Do NOT say "most jobs cost less than your deductible" or compare to a $500 deductible.
+
+## Starting-at disclosure (required wherever prices appear)
+Short form (cards, flyers, buttons): **"All prices are starting-at rates. Exact price confirmed in writing before work begins."**
+
+Long form (site, rate card, brochure):
+> **Starting-at pricing.** Prices shown are minimums for standard factory paint on everyday vehicles with typical-size damage. Exotic, luxury and high-line vehicles (Lamborghini, Ferrari, Porsche, McLaren, Bentley, Rolls-Royce and similar), tri-coat, pearl, matte, candy and other specialty paints, ceramic-coated or PPF/wrapped panels, larger or deeper damage, and multiple panels cost more. Your exact price is quoted from photos or in person and confirmed in writing before any work starts.
 
 ## Commercial / B2B (quote; these are the floor)
-- Dealer recon: PDR from $85/ding at volume, bumper scuff from $225, wheel from $110. Weekly lot route.
-- Collision centers: sublet PDR & spot repair — save the R&I and booth time. Per-job or day rate.
+- Dealer recon: bumper scuff starting at $225, wheel starting at $220, scratch repair by quote. Weekly lot route.
+- Collision centers: sublet spot paint & bumper repair on small damage — save booth time. Per-job or day rate.
 - Fleets & property managers: on-site "Repair Days" at the lot / apartment complex.
 - Exotic & high-line: PPF/ceramic-aware, factory-match paint, photo-documented. Quote only.
 

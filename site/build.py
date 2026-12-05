@@ -4,18 +4,18 @@ import json, pathlib, shutil
 
 ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "public"
-SITE = "https://bro.itcosc.com"
+SITE = "https://drscratchy.com"
 PHONE, TEL, SMS = "(951) 933-6030", "tel:+19519336030", "sms:+19519336030"
 
 PAGES = [  # file, nav label, <title>, meta description
     ("index.html", "Home", "Dr. Scratch | Mobile Scratch & Dent Repair | Riverside County",
-     "Mobile scratch, dent, bumper and paint repair in Riverside County and the Inland Empire. Flat rates, we come to you, love it or it's free. Call or text (951) 933-6030."),
+     "Mobile scratch, dent, bumper and paint repair in Riverside County and the Inland Empire. Starting-at flat rates, price in writing, we come to you. Call or text (951) 933-6030."),
     ("pricing.html", "Prices", "Flat-Rate Prices | Dr. Scratch Mobile Repair",
-     "Flat-rate prices for door dings, paint scratches, key scratches, bumper scuffs, curb rash and headlights. Locked before we start. Call or text (951) 933-6030."),
+     "Starting-at prices for paint scratches, key scratches, bumper scuffs, curb rash, headlights and chip fills. Exact price locked in writing before we start. Call or text (951) 933-6030."),
     ("commercial.html", "Dealers & Fleets", "Dealers, Collision Centers & Fleets | Dr. Scratch",
-     "Mobile PDR and spot repair for dealerships, collision centers, fleets, property managers and high-line owners in the Inland Empire."),
+     "Mobile scratch, bumper, wheel and spot paint repair for dealerships, collision centers, fleets, property managers and high-line owners in the Inland Empire."),
     ("about.html", "About", "About Adolfo Vazquez | Dr. Scratch",
-     "Dr. Scratch is owner-operated by Adolfo Vazquez. Mobile, local, flat rates, and a love-it-or-it's-free guarantee."),
+     "Dr. Scratch is owner-operated by Adolfo Vazquez. Mobile, local, starting-at flat rates, price in writing before work starts."),
     ("downloads.html", "Downloads", "Downloads: Brochure, Cards & Rate Card | Dr. Scratch",
      "Download the Dr. Scratch brochure, business cards, flyer and flat-rate card."),
 ]
@@ -33,10 +33,9 @@ SCHEMA = {
     "knowsLanguage": ["en", "es"],
     "slogan": "Tired of the eyesore? The Doctor comes to your door.",
     "makesOffer": [
-        {"@type": "Offer", "name": "Door ding paintless dent repair", "price": "129", "priceCurrency": "USD"},
-        {"@type": "Offer", "name": "Bumper scuff repair", "price": "349", "priceCurrency": "USD"},
-        {"@type": "Offer", "name": "Paint scratch repair per panel", "price": "349", "priceCurrency": "USD"},
-        {"@type": "Offer", "name": "Wheel curb rash repair", "price": "149", "priceCurrency": "USD"},
+                {"@type": "Offer", "name": "Bumper scuff repair (starting at)", "price": "300", "priceCurrency": "USD"},
+        {"@type": "Offer", "name": "Paint scratch repair per panel (starting at)", "price": "300", "priceCurrency": "USD"},
+        {"@type": "Offer", "name": "Wheel curb rash repair (starting at)", "price": "350", "priceCurrency": "USD"},
     ],
 }
 
@@ -59,7 +58,7 @@ HEAD = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600;700&family=Big+Shoulders+Display:wght@800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css?v=7">
+<link rel="stylesheet" href="/assets/styles.css?v=9">
 {schema}
 </head>
 <body>
@@ -84,8 +83,8 @@ FOOT = """</main>
     </div>
     <div><h4>Call or text</h4><ul><li><a href="{tel}">{phone}</a></li><li><a href="{sms}">Text a photo</a></li><li>Se habla español</li></ul></div>
     <div><h4>Services</h4><ul><li><a href="/pricing.html">Flat-rate prices</a></li><li><a href="/pricing.html#packages">Packages</a></li><li><a href="/commercial.html">Dealers &amp; fleets</a></li><li><a href="/commercial.html#collision">Collision centers</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="/about.html">About Adolfo</a></li><li><a href="/about.html#guarantee">Love-it-or-it's-free guarantee</a></li><li><a href="/downloads.html">Brochure &amp; cards</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
-    <div class="fine"><span>&copy; {year} Dr. Scratch Mobile Scratch &amp; Dent Repair. All prices are starting flat rates, confirmed from your photo before work begins.</span><span>Cash &middot; Card &middot; Zelle &middot; Venmo &middot; Photos: Pexels stock, real job photos coming</span></div>
+    <div><h4>Company</h4><ul><li><a href="/about.html">About Adolfo</a></li><li><a href="/downloads.html">Brochure &amp; cards</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
+    <div class="fine"><span>&copy; {year} Dr. Scratch Mobile Scratch &amp; Dent Repair. All prices are starting-at rates. Exact price confirmed in writing before work begins. $300 minimum service call.</span><span>Cash &middot; Card &middot; Zelle &middot; Venmo &middot; Photos: Pexels stock, real job photos coming</span></div>
   </div>
 </footer>
 <div class="callbar"><a class="btn btn-red" href="{tel}">{iphone}Call</a><a class="btn btn-white" href="{sms}">{itext}Text a photo</a></div>

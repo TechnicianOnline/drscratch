@@ -28,12 +28,11 @@ Not legal advice. Get these done before advertising heavy. Items marked **verify
 - **Commercial auto** — for the work vehicle.
 - B2B accounts will often want a **Certificate of Insurance (COI)** naming them. Ask your agent.
 
-## 5. The money-back guarantee — write it down
-"Love it or it's free" is a real promise. Put it on the work order:
-- What's covered (workmanship on the repair performed).
-- What it means: you'll redo it; if it still isn't right, you refund what they paid for that repair.
-- How long the customer has to raise an issue (e.g., 7 or 30 days — pick one and stick to it).
-- What's not covered (new damage, damage outside the repaired area, unrealistic expectations noted before work — e.g., deep rust, cracked plastic).
+## 5. Written price and sign-off — no refund promises
+No money-back guarantee is offered. Don't promise refunds or "you don't pay" — not in writing, not out loud. Instead:
+- Put the exact price on the signed work order before you start.
+- Note pre-existing problems you see (deep rust, cracked plastic, faded paint) on the work order before work.
+- Walk the car with the customer in good light and get their sign-off before you collect payment.
 
 Keep the wording on the website, cards and work order the same.
 

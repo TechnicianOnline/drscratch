@@ -11,12 +11,12 @@ Priorities in order: **(1) be findable on Google, (2) post before/afters daily, 
 
 ### Google Business Profile (most important — this is where people search "scratch repair near me")
 - Create at business.google.com. Name: **Dr. Scratch Mobile Scratch & Dent Repair** (only use a name you can back up — Google suspends keyword-stuffed names; verify against your DBA).
-- **Primary category:** Auto body shop (or "Paintless dent removal service" — pick whichever Google offers; add the other as secondary). Also add: Auto restoration service, Auto painting (if available).
+- **Primary category:** Auto body shop (skip any dent-removal category — we don't offer it). Also add: Auto restoration service, Auto painting (if available).
 - **Service-area business:** hide your home address, list cities: Riverside, Corona, Eastvale, Norco, Jurupa Valley, Moreno Valley, Perris, Menifee, Murrieta, Temecula, Lake Elsinore, Hemet.
 - Hours: realistic. Set "Messaging/Text" as the main contact.
 - Add every service from the menu with prices.
 - **Photos:** logo, you with the truck, 10+ before/afters. Add 2 new photos every week.
-- Description: "Mobile scratch, dent and paint repair. We come to your driveway, office or lot. Flat rates, photo quotes by text, and a love-it-or-it's-free guarantee. Cash price usually beats your insurance deductible."
+- Description: "Mobile scratch, dent and paint repair. We come to your driveway, office or lot. Flat rates, photo quotes by text, exact price in writing before we start. Every single-panel repair starts under a typical $1,000 deductible."
 - Verification may take days — start Day 1.
 
 ### Yelp for Business
@@ -24,11 +24,11 @@ Priorities in order: **(1) be findable on Google, (2) post before/afters daily, 
 
 ### Nextdoor business page
 - Create page, pick your neighborhoods. Ask 5 friends/family who live on Nextdoor to "recommend" you.
-- Post an intro: who you are, local, photo of you, what you fix, the guarantee.
+- Post an intro: who you are, local, photo of you, what you fix, how the pricing works.
 
 ### Facebook + Instagram + TikTok
 - Facebook business page + Instagram account (same handle, e.g. **@drscratch951** — check availability).
-- **Facebook Marketplace:** post service listings (category: Services / Auto) — one per service: "Bumper scuff repair — mobile, $349 flat."
+- **Facebook Marketplace:** post service listings (category: Services / Auto) — one per service: "Bumper repair — mobile, starting at $300."
 - Join local groups: city community groups, "Riverside Car Meets," "IE Car Enthusiasts," lowrider/club pages. Post before/afters where rules allow.
 - TikTok/Reels: 15–30 sec before→after videos. The reveal is the content.
 
@@ -51,7 +51,7 @@ Priorities in order: **(1) be findable on Google, (2) post before/afters daily, 
 | Evening | Answer every comment/DM. Renew Marketplace / Craigslist listings |
 | Weekly | 1 Nextdoor post, 2 new GBP photos, 1 "Google post" (offer or before/after) |
 
-Captions that work: "Bumper scuff in Corona → gone in 2 hrs at the customer's driveway. $349 flat." Include the city name every time.
+Captions that work: "Bumper scuff in Corona → gone in 2 hrs at the customer's driveway. Starting at $300." Include the city name every time.
 
 ---
 
@@ -67,7 +67,7 @@ Captions that work: "Bumper scuff in Corona → gone in 2 hrs at the customer's 
 ### Door-hanger route math
 - 1 hour = about **80–100 doors** in a dense neighborhood.
 - Typical response: about **0.5–1%** (about, varies a lot).
-- 500 hangers ≈ 5–6 hours ≈ **3–5 calls** ≈ **2–3 jobs** ≈ **$600–$1,000**.
+- 500 hangers ≈ 5–6 hours ≈ **3–5 calls** ≈ **2–3 jobs** ≈ **$800–$1,200**.
 - Best targets: neighborhoods with newer cars parked outside, apartment parking lots (with permission), streets with tight driveways (bumper scuffs!).
 - Hang Thurs–Sat afternoons. Hit the same area twice, 2 weeks apart.
 
@@ -101,12 +101,12 @@ Look at it every Sunday: which source made the most **money** (not calls)? Do mo
 
 | Pace | Jobs/day | Avg ticket | Days | Month |
 |---|---|---|---|---|
-| Starting out | 1 | $300 | 22 | $6,600 |
-| Steady | 2 | $300 | 22 | $13,200 |
-| Busy | 3 | $300 | 22 | **$19,800** |
-| Busy + upsells | 3 | $375 | 22 | $24,750 |
+| Starting out | 1 | $400 | 22 | $8,800 |
+| Steady | 2 | $400 | 22 | $17,600 |
+| Busy | 3 | $400 | 22 | **$26,400** |
+| Busy + upsells | 3 | $475 | 22 | $31,350 |
 
-Before materials, gas, insurance and taxes. Upsells (extra dings, headlights) are the fastest way to raise the average ticket — offer them every job.
+Before materials, gas, insurance and taxes. Upsells (chip fills, headlights, curb rash) are the fastest way to raise the average ticket — offer them every job.
 
 ---
 
@@ -118,16 +118,16 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 **Who:** Used car manager or recon/service manager at Riverside Auto Center, Corona, Temecula Valley, Moreno Valley auto malls and independent used lots.
 **Pitch:**
 > "Hi, I'm Adolfo with Dr. Scratch — mobile scratch, dent and wheel repair.
-> I come to your lot and fix dings, bumper scuffs and curb rash on your used inventory — no sublet trip, no downtime.
-> PDR from $85 a ding at volume, bumpers from $225, wheels from $110.
+> I come to your lot and fix scratches, bumper scuffs, curb rash and headlights on your used inventory — no sublet trip, no downtime.
+> Bumpers starting at $225, wheels starting at $220, scratches by quote.
 > I can do a free test car this week so you see the work.
 > What day is your lot least crazy?"
 
 ### 2. Collision centers
 **Who:** Shop owner or production manager at independent collision shops (not just big chains).
 **Pitch:**
-> "Hey, I'm Adolfo — I do mobile PDR and spot repair.
-> When you've got a ding or small scuff on a car that's already in, I can handle it on site so you don't tie up a tech or booth time.
+> "Hey, I'm Adolfo — I do mobile spot paint and bumper repair.
+> When you've got a small scuff or scratch on a car that's already in, I can handle it on site so you don't tie up a tech or booth time.
 > Per-job or day rate, invoiced to you.
 > I'm fast, clean, and I don't poach your customers.
 > Can I leave my card and do one car for you to check my work?"
@@ -138,7 +138,7 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 > "Hi, Adolfo with Dr. Scratch — I repair scratches and dents on fleet vans right in your yard.
 > Clean trucks look like a better company to your customers.
 > I come once a month, fix what's new, and you get one invoice.
-> Most dings run under $130 each, no downtime.
+> Starting-at rates per repair, quoted in writing, no downtime.
 > Want me to walk your yard and send a quote?"
 
 ### 4. Property managers & apartment complexes ("Repair Day")
@@ -153,8 +153,8 @@ Retail pays fast. B2B pays steady. Goal: 2–3 accounts that give you work every
 ### 5. Exotic & high-line (detail shops, PPF/ceramic shops, car meets)
 **Who:** Detail and PPF shop owners; organizers of Cars & Coffee.
 **Pitch:**
-> "Hey, I'm Adolfo with Dr. Scratch — high-end mobile paint and dent repair.
-> Your clients come to you for protection — some of them come in with chips, rash and dings first.
+> "Hey, I'm Adolfo with Dr. Scratch — high-end mobile paint and scratch repair.
+> Your clients come to you for protection — some of them come in with chips, scratches and curb rash first.
 > I fix it before you film or coat it: factory-match paint, PPF/ceramic-aware, photo-documented.
 > You keep the client, I'm your repair guy.
 > Can I drop by with my before/after book this week?"

@@ -323,3 +323,9 @@ input:focus,select:focus,textarea:focus{border-color:var(--red-hi);outline:none;
   .dl .ctas .btn{flex:1 1 auto}
 }
 @media (max-width:600px){.svc:not(:has(svg)){grid-template-columns:minmax(0,1fr)}}
+
+/* starting-at labels + disclosure */
+.rows .p::before,.pkg .p::before{content:"Starting at";display:block;font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.02em;text-transform:none;color:#64646b;text-align:right;line-height:1;margin-bottom:2px}
+.pkg .p::before{color:inherit;opacity:.8}
+.disclosure{margin-top:22px;padding:16px 18px;border:2px solid var(--red);border-radius:12px;background:#fff;color:#2a2a2e;font-size:15px;line-height:1.5}
+.disclosure b{color:var(--red)}

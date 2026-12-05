@@ -2,8 +2,8 @@
 
 Website, print collateral and sales playbook for Adolfo Vazquez's mobile scratch, dent and paint repair business (Riverside County / Inland Empire). Call or text (951) 933-6030.
 
-- **Live site:** https://bro.itcosc.com (Cloudflare Worker `drscratch`, static assets)
-- **Brand source of truth:** [BRAND.md](BRAND.md) — prices, motto, guarantee, colours. Change prices there first.
+- **Live site:** https://drscratchy.com (Cloudflare Worker `drscratch`; www, dritchy.com and bro.itcosc.com 301 to it)
+- **Brand source of truth:** [BRAND.md](BRAND.md) — prices, motto, disclosures, colours. Change prices there first.
 
 ## Layout
 | Path | What |
@@ -23,6 +23,6 @@ npx wrangler deploy        # needs CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID 
 
 ## Verify with Adolfo before printing in bulk
 - Service-area cities, payment methods (cash / card / Zelle), Spanish spoken
-- He agrees to honor the flat rates and the "love it or it's free" guarantee as written
+- He agrees to the starting-at prices (about 2x market, $350 minimum) and quotes exotic/specialty paint higher, in writing
 - California BAR Automotive Repair Dealer registration (see `playbook/compliance-checklist.md`)
 - Add real before/after photos and real Google reviews once he has them. None are faked here.
