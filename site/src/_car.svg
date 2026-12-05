@@ -1,0 +1,82 @@
+<svg viewBox="0 0 800 500" aria-hidden="true">
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4a5c"/><stop offset=".28" stop-color="#e0182e"/>
+      <stop offset=".62" stop-color="#b30f22"/><stop offset="1" stop-color="#4f0510"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a5260"/><stop offset=".5" stop-color="#14161b"/><stop offset="1" stop-color="#2a2f38"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/><stop offset=".5" stop-color="#8d939c"/><stop offset="1" stop-color="#e3e5e8"/>
+    </linearGradient>
+    <linearGradient id="shineg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1216"/><stop offset="1" stop-color="#1a0c0f"/>
+    </linearGradient>
+    <clipPath id="bodyclip"><path id="bodyshape" d="M80 350 L128 350 A72 72 0 0 1 272 350 L528 350 A72 72 0 0 1 672 350 L730 350 L746 318 L741 270 C720 255 660 248 600 244 C560 200 500 168 430 162 L340 162 C300 165 260 190 225 228 C170 236 110 248 78 262 C62 270 55 300 62 330 Z"/></clipPath>
+  </defs>
+  <!-- far layer: house + palm (we come to your door) -->
+  <g opacity=".9">
+    <path d="M430 210 L560 120 L780 120 L800 140 L800 360 L430 360 Z" fill="url(#far)"/>
+    <path d="M410 214 L560 108 L800 108" fill="none" stroke="#3a1a20" stroke-width="10" stroke-linejoin="round"/>
+    <rect x="650" y="215" width="58" height="140" rx="3" fill="#120809"/>
+    <circle cx="696" cy="290" r="4" fill="#c8ccd2"/>
+    <rect x="530" y="185" width="70" height="56" fill="#3d1c12"/><rect x="530" y="185" width="70" height="56" fill="none" stroke="#120809" stroke-width="5"/>
+    <path d="M565 185 V241 M530 213 H600" stroke="#120809" stroke-width="4"/>
+    <path d="M120 360 C128 290 132 210 150 120" fill="none" stroke="#24100f" stroke-width="12" stroke-linecap="round"/>
+    <g fill="#1f0d10">
+      <path d="M150 120 C110 100 70 110 40 140 C80 118 115 118 150 124Z"/>
+      <path d="M150 120 C170 85 210 75 250 90 C210 88 180 100 152 124Z"/>
+      <path d="M150 120 C130 80 100 60 70 58 C105 75 128 95 148 124Z"/>
+      <path d="M150 120 C190 110 225 125 245 160 C215 135 185 128 152 126Z"/>
+      <path d="M150 120 C120 125 95 150 88 185 C108 155 128 138 152 126Z"/>
+    </g>
+  </g>
+  <ellipse cx="410" cy="420" rx="380" ry="20" fill="#000" opacity=".6"/>
+  <!-- body -->
+  <use href="#bodyshape" fill="url(#paint)"/>
+  <g clip-path="url(#bodyclip)">
+    <path d="M60 282 C200 270 520 268 750 280" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+    <path d="M60 300 C200 290 520 288 750 298 L750 360 L60 360Z" fill="#000" opacity=".22"/>
+    <path d="M150 238 C260 222 420 214 610 236" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round"/>
+    <rect class="shine" x="-160" y="140" width="90" height="240" fill="url(#shineg)" transform="skewX(-18)"/>
+  </g>
+  <path d="M250 230 C285 196 315 178 345 176 L425 176 C480 180 530 206 563 240 Z" fill="url(#glass)"/>
+  <path d="M422 176 L432 240" stroke="#7d0a16" stroke-width="9"/>
+  <g fill="none" stroke="#5e0610" stroke-width="2.5">
+    <path d="M272 244 L282 346"/><path d="M470 242 L466 346"/><path d="M565 242 C580 280 580 320 560 346"/>
+  </g>
+  <rect x="420" y="262" width="34" height="7" rx="3.5" fill="#2b0308"/>
+  <path d="M70 286 L98 282 L100 296 L66 300Z" fill="#fff6d6"/>
+  <path d="M736 278 L746 276 L748 300 L738 302Z" fill="#ff7a85"/>
+  <path d="M258 236 L250 252 L270 252Z" fill="#2b0308"/>
+  <!-- the eyesore: key scratch on the door -->
+  <path class="scratch" d="M296 304 L322 298 L330 301 L356 293 L372 296 L392 288 L410 290 L438 282" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the eyesore: dent on quarter panel -->
+  <g class="dent" fill="none" stroke="#2b0308" stroke-opacity=".75">
+    <ellipse cx="520" cy="300" rx="22" ry="14" stroke-width="3"/><ellipse cx="520" cy="300" rx="11" ry="7" stroke-width="2"/>
+  </g>
+  <!-- wheels -->
+  <g>
+    <circle cx="200" cy="352" r="62" fill="#0b0b0c"/><circle cx="200" cy="352" r="42" fill="url(#rim)"/>
+    <g stroke="#55595f" stroke-width="7" stroke-linecap="round"><path d="M200 318V386M170 335L230 369M170 369L230 335"/></g>
+    <circle cx="200" cy="352" r="11" fill="#d4142a"/>
+    <circle cx="600" cy="352" r="62" fill="#0b0b0c"/><circle cx="600" cy="352" r="42" fill="url(#rim)"/>
+    <g stroke="#55595f" stroke-width="7" stroke-linecap="round"><path d="M600 318V386M570 335L630 369M570 369L630 335"/></g>
+    <circle cx="600" cy="352" r="11" fill="#d4142a"/>
+  </g>
+  <!-- callouts -->
+  <g font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="24">
+    <g class="call-before">
+      <path d="M380 290 L380 120" stroke="#fff" stroke-width="2"/><circle cx="380" cy="290" r="5" fill="#fff"/>
+      <rect x="300" y="86" width="160" height="38" rx="8" fill="#fff"/><text x="380" y="113" text-anchor="middle" fill="#0d0d0f">KEY SCRATCH</text>
+    </g>
+    <g class="call-after">
+      <path d="M380 290 L380 120" stroke="#fff" stroke-width="2"/><circle cx="380" cy="290" r="5" fill="#fff"/>
+      <rect x="290" y="86" width="180" height="38" rx="8" fill="#d4142a"/><text x="380" y="113" text-anchor="middle" fill="#fff">GONE. FLAT RATE.</text>
+    </g>
+  </g>
+</svg>
